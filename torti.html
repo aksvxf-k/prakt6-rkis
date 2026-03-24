@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тортики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- шапка с навигацией -->
+     <header class="cake-header">
+         <nav class="main-nav">
+    <ul>
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#catalog">Каталог</a></li>
+      <li><a href="2.html">Заказать</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+     </header>
+
+<!--секция с рекламой-->
+     <section id="home" class="banner" style="
+  background-image: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1)), url(фон.jpg);
+  padding: 60px 0;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #4a2c1a;
+">
+  <div class="content" style="
+    max-width: 600px;
+    margin: 0 auto;
+    color: #fff2e0;
+  ">
+    <h2 style="
+      font-size: 32px;
+      margin-bottom: 0px;
+      width: 100%;
+    ">Наши торты</h2>
+    
+    <p style="
+      font-size: 18px;
+      margin-bottom: 0px;
+      width: 100%;
+      margin-top: 0;
+    ">Вкусные торты ручной работы<br>
+    </p>
+    
+    <a href="#catalog" style="
+      background: #c49a6c;
+      color: white;
+      padding: 12px 30px;
+      text-decoration: none;
+      border-radius: 25px;
+      font-size: 16px;
+    ">Смотреть каталог</a>
+  </div>
+</section>
+
+<!--преимущества-->
+<section style="
+  background: #f5e6d3;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+">
+  <h2 style="
+    color: #4a2c1a;
+    font-size: 36px;
+    margin-bottom: 40px;
+  ">Наши преимущества</h2>
+  
+  <div style="
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+  ">
+    
+    <div style="
+      background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('выпечка.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 25px;
+      border-radius: 15px;
+      width: 200px;
+      min-height: 200px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      border: 1px solid #d4b08c;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    ">
+      <h3 style="color: #4a2c1a; margin: 0 0 10px 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Свежая выпечка</h3>
+      <p style="color: #4a2c1a; font-size: 14px; margin: 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Готовим каждый день с утра</p>
+    </div>
+    
+    <div style="
+      background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('продукты.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 25px;
+      border-radius: 15px;
+      width: 200px;
+      min-height: 200px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      border: 1px solid #d4b08c;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    ">
+      <h3 style="color: #4a2c1a; margin: 0 0 10px 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Натуральные продукты</h3>
+      <p style="color: #4a2c1a; font-size: 14px; margin: 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Только качественные ингредиенты</p>
+    </div>
+    
+    <div style="
+      background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('доставка.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 25px;
+      border-radius: 15px;
+      width: 200px;
+      min-height: 200px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      border: 1px solid #d4b08c;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    ">
+      <h3 style="color: #4a2c1a; margin: 0 0 10px 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Бесплатная доставка</h3>
+      <p style="color: #4a2c1a; font-size: 14px; margin: 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">При заказе от 2000 ₽</p>
+    </div>
+
+    <div style="
+      background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('дизайн.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 25px;
+      border-radius: 15px;
+      width: 200px;
+      min-height: 200px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      border: 1px solid #d4b08c;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    ">
+      <h3 style="color: #4a2c1a; margin: 0 0 10px 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Индивидуальный дизайн</h3>
+      <p style="color: #4a2c1a; font-size: 14px; margin: 0; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Сделаем торт по вашему фото</p>
+    </div>  
+  </div>
+</section>
+
+<!--выбор услуги-->
+<section id="catalog" class="select" style="
+  background: #e6d5b8;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+">
+  <div class="content">
+    <h1 style="
+    width: 100%;
+    color: #4a2c1a; 
+    margin-bottom: 30px; 
+    text-align: center;">Выберите торт</h1>
+    
+    <div class="select_cakes" style="
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    ">
+      
+     <div class="select_cake" style="
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 180px;
+  border: 1px solid #c49a6c;
+  text-align: center;
+">
+  <img src="шоколад.jpg" style="
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+  ">
+  <h3 style="color: #6f4e37; margin: 0 0 10px 0;">Шоколадный</h3>
+  <p style="color: #8b6b51; margin: 0 0 15px 0;">4200 ₽</p>
+  <a href="2.html" style="
+    background: #c49a6c;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  ">Выбрать</a>
+</div>
+      
+      <div class="select_cake" style="
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        width: 180px;
+        border: 1px solid #c49a6c;
+      ">
+        <img src="ягоды.jpg" style="
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+  ">
+        <h3 style="color: #6f4e37;">Ягодный</h3>
+        <p style="color: #8b6b51;">5200 ₽</p>
+        <a href="2.html" style="
+          background: #c49a6c;
+          color: white;
+          border: none;
+          padding: 8px 20px;
+          border-radius: 20px;
+          margin-top: 10px;
+          cursor: pointer;
+        ">Выбрать</a>
+      </div>
+      
+      <div class="select_cake" style="
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        width: 180px;
+        border: 1px solid #c49a6c;
+      ">
+        <img src="сливочный.jpg" style="
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+  ">
+        <h3 style="color: #6f4e37;">Сливочный</h3>
+        <p style="color: #8b6b51;">6700 ₽</p>
+        <a href="2.html" style="
+          background: #c49a6c;
+          color: white;
+          border: none;
+          padding: 8px 20px;
+          border-radius: 20px;
+          margin-top: 10px;
+          cursor: pointer;
+        ">Выбрать</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!--блок о компании-->
+<section class="about" style="
+  background: #6f4e37;
+  padding: 50px 0;
+  font-family: Arial, sans-serif;
+">
+  <div class="about_wrap" style="
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+  ">
+    <div class="about_text" style="
+      background: #f5e6d3;
+      border-radius: 20px;
+      padding: 40px;
+      width: 100%;
+      color: #4a2c1a;
+    ">
+      <h2 style="font-size: 36px; margin-bottom: 20px;">О нашей кондитерской</h2>
+      <p style="font-size: 18px; line-height: 1.6; max-width: 600px; color:#6f4e37">
+        Печем вкусные торты с 2010 года. Только натуральные продукты и ручная работа.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!--отзывы-->
+<section class="reviews" style="
+  background: #f5e6d3;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+">
+  <div class="content" style="
+    max-width: 1000px;
+    margin: 0 auto;
+  ">
+    <h2 style="
+      color: #4a2c1a;
+      font-size: 36px;
+      margin-bottom: 40px;
+    ">Отзывы</h2>
+    
+    <div style="
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    ">
+      
+      <div class="review" style="
+        background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('торт1.jpg');
+        background-size: cover;
+      background-position: center;
+      min-height: 250px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+        padding: 25px;
+        border-radius: 20px;
+        width: 250px;
+        border: 1px solid #c49a6c;
+      ">
+        <div style="font-size: 48px; margin-bottom: 15px;">👩🏻</div>
+        <div class="review__text">
+          <p style="color: #6f4e37; font-style: italic;">"Очень вкусный торт, свежий и красивый. Спасибо!"</p>
+          <h4 style="color: #4a2c1a; margin-top: 15px;">Анна</h4>
+        </div>
+      </div>
+      
+      <div class="review" style="
+        background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('торт2.jpg');
+        background-size: cover;
+      background-position: center;
+      min-height: 250px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+        padding: 25px;
+        border-radius: 20px;
+        width: 250px;
+        border: 1px solid #c49a6c;
+      ">
+        <div style="font-size: 48px; margin-bottom: 15px;">👦🏻</div>
+        <div class="review__text">
+          <p style="color: #6f4e37; font-style: italic;">"Заказывали на день рождения, все гости были в восторге!"</p>
+          <h4 style="color: #4a2c1a; margin-top: 15px;">Михаил</h4>
+        </div>
+      </div>
+      
+      <div class="review" style="
+        background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url('торт3.jpg');
+        background-size: cover;
+      background-position: center;
+      min-height: 250px;
+      box-shadow: 0 5px 15px rgba(106, 78, 55, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+        padding: 25px;
+        border-radius: 20px;
+        width: 250px;
+        border: 1px solid #c49a6c;
+      ">
+        <div style="font-size: 48px; margin-bottom: 15px;">👩🏻</div>
+        <div class="review__text">
+          <p style="color: #6f4e37; font-style: italic;">"Лучшие десерты в городе! Теперь хожу только сюда."</p>
+          <h4 style="color: #4a2c1a; margin-top: 15px;">Елена</h4>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!--обратная связь-->
+<section id="contacts" class="feedback" id="feedback" style="
+  background: #e6d5b8;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+">
+  <div class="content" style="
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #c49a6c;
+  ">
+    <h2 style="
+      color: #4a2c1a;
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 30px;
+    ">Свяжитесь с нами</h2>
+    
+    <div class="form__contact" style="margin-bottom: 25px;">
+      <h3 style="color: #6f4e37; margin-bottom: 15px;">Наши контакты</h3>
+      <p style="color: #4a2c1a;">📱 +7 985 517 65 45</p>
+      <p style="color: #4a2c1a;">✉️ nelza@rkn.ru</p>
+      <p style="color: #4a2c1a;">📍 Костомаровская наб. 29с1</p>
+    </div>
+    
+    <div class="form__download" style="margin-bottom: 25px;">
+      <h3 style="color: #6f4e37; margin-bottom: 15px;">Оставьте заявку</h3>
+      <input type="text" placeholder="Ваше имя" style="
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #c49a6c;
+        border-radius: 10px;
+        box-sizing: border-box;
+      ">
+      <input type="email" placeholder="Ваш email" style="
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #c49a6c;
+        border-radius: 10px;
+        box-sizing: border-box;
+      ">
+      <textarea placeholder="Ваш заказ или вопрос" rows="4" style="
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #c49a6c;
+        border-radius: 10px;
+        box-sizing: border-box;
+      "></textarea>
+    </div>
+    
+    <div class="form__submit" style="text-align: center;">
+      <button style="
+        background: #c49a6c;
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 25px;
+        font-size: 18px;
+        cursor: pointer;
+      ">Отправить</button>
+    </div>
+    
+  </div>
+</section>
+
+<!--карта-->
+<section class="map" style="
+  background: #f5e6d3;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+">
+  <div class="content" style="
+    max-width: 1000px;
+    margin: 0 auto;
+  ">
+    <h2 style="
+      color: #4a2c1a;
+      font-size: 36px;
+      margin-bottom: 30px;
+    ">Как нас найти</h2>
+    
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.12345!2d37.6687!3d55.7504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzAxLjUiTiAzN8KwNDAnMDcuMyJF!5e0!3m2!1sru!2sru!4v1234567890!5m2!1sru!2sru"
+  width="100%" 
+  height="400" 
+  style="border:0; border-radius: 20px;" 
+  allowfullscreen="" 
+  loading="lazy">
+</iframe>
+    
+    <p style="
+      color: #4a2c1a;
+      margin-top: 20px;
+      font-size: 18px;
+    ">Костомаровская набережная, 29с1, Москва</p>
+  </div>
+</section>
+
+<!--подвал сайта-->
+<footer>
+  <div class="content">
+    <div class="footer_info">
+      <h3>О кондитерской</h3>
+      <p>Печём давно и качественно, уже 67 лет слаженной работы</p>
+    </div>
+    <div class="footer_social">
+      <h3> Соц.сети</h3>
+      <ul>
+        <li><a href="https://t.me/aksvxf_k">📱 Telegram</a></li>
+        <li><a href="1.html">📷 Instagram</a></li>
+        <li><a href="1.html">💬 WhatsАpp</a></li>
+        <li><a href="1.html">ⓕ Facebook</a></li>
+        <li><a href="1.html">▶️ YouTube</a></li>
+      </ul>
+    </div>
+    <div class="footer_menu">
+      <nav>
+        <h3>Навигация</h3>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="2.html">Заказать</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(фон2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+.delivery {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.delivery_text {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.delivery_text h1 {
+    font-size: 2.2rem;
+    color: #3e2c1a;
+    margin-bottom: 20px;
+}
+
+.delivery_text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #5e4b3a;
+}
+
+.cakes {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.cake {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.cake:hover {
+    transform: translateY(-5px);
+}
+
+.cake_left {
+    flex: 1;
+}
+
+.cake_right {
+    flex-shrink: 0;
+    width: 200px;
+}
+
+.cake_img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.cake_descript {
+    margin-bottom: 25px;
+}
+
+.cake_descript_title {
+    font-size: 1.8rem;
+    color: #3e2c1a;
+    margin-bottom: 15px;
+    border-left: 5px solid #c49a6c;
+    padding-left: 20px;
+}
+
+.cake_descript_text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #5e4b3a;
+    padding-left: 25px;
+}
+
+.cake_buy {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: #f9f2e6;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.cake_buy_wrap {
+    flex: 1;
+    min-width: 180px;
+}
+
+.cake_buy_wrap h3 {
+    color: #3e2c1a;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.cake_buy_wrap_filling,
+.cake_buy_wrap_price {
+    list-style: none;
+    padding-left: 0;
+}
+
+.cake_buy_wrap_filling li,
+.cake_buy_wrap_price li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+    color: #5e4b3a;
+}
+
+.cake_buy_wrap_filling li::before {
+    content: "🙟";
+    position: absolute;
+    left: 0;
+}
+
+.cake_buy_wrap_price li::before {
+    content: "🙝";
+    position: absolute;
+    left: 0;
+}
+
+@media (max-width: 768px) {
+    .cake {
+        flex-direction: column;  
+    }
+    
+    .cake_right {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    .delivery_text {
+        padding: 25px;
+    }
+    
+    .delivery_text h1 {
+        font-size: 1.8rem;
+    }
+    
+    .cake_descript_title {
+        font-size: 1.4rem;
+    }
+    
+    .cake_buy {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

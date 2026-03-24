@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ЗАПРЕТ</title>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { width: 100%; height: 100%; }
+        body {
+            animation: blink 0.5s infinite step-end;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Arial Black', sans-serif;
+            
+        }
+        .text {
+            color: red;
+            font-size: 5vw;
+            font-weight: 300;
+            text-align: center;
+            text-transform: uppercase;
+            border: 8px solid red;
+            padding: 20px;
+            background: rgba(0,0,0,0.2);
+            
+        }
+        @keyframes blink {
+            0% { background: black; }
+            50% { background: white; }
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="text">
+        Данная ссылка недействительна по требованию роскомнадзора
+    </div>
+</body>
+</html>
