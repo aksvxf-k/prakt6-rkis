@@ -140,6 +140,39 @@ body {
     left: 0;
 }
 
+.price {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.price table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-collapse: collapse;
+    background-color: #c49a6c;
+}
+
+.price tr {
+    color: #6f4e37;
+    padding: 16px;
+    font-weight: 550;
+    font-size: 1.1em;
+    text-align: center;
+    border-bottom: 3px solid #674625;
+    border: 1px solid #4a2c1b;
+}
+
+.price td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #705229;
+    color: #4a2c1b;
+    border-left: 1px solid #705229;
+}
+
 @media (max-width: 768px) {
     .cake {
         flex-direction: column;  
